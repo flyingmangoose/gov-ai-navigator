@@ -54,7 +54,7 @@ async function audit(page, width, label) {
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT);
     while (walker.nextNode()) {
       const el = walker.currentNode;
-      if (el.closest("script, style, noscript")) continue;
+      if (el.closest("script, style, noscript, svg")) continue;
       const direct = [...el.childNodes].some((node) => node.nodeType === 3 && node.textContent.trim());
       if (!direct) continue;
       const size = parseFloat(getComputedStyle(el).fontSize);
@@ -66,10 +66,10 @@ async function audit(page, width, label) {
       hits,
       scroll,
       small: small.slice(0, 12),
-      hasReviewed: text.includes("Last reviewed: December 2026"),
-      hasEdition: text.includes("December 2026 edition"),
+      hasReviewed: text.includes("Last reviewed December 2, 2026"),
+      hasEdition: /december 2026 edition/i.test(text),
       hasUnplotted: text.includes("Not yet plotted"),
-      hasRank: text.includes("How we rank"),
+      hasRank: text.includes("The top 10 to buy and use today"),
       hasCaliber: text.includes("See how Caliber works"),
       hasContact: text.includes("Talk to me before you buy"),
       hasBook: text.includes("Book a 30-minute decision review"),
@@ -94,8 +94,8 @@ async function audit(page, width, label) {
   });
 
   const shots = [
-    ["#masthead", `${label}-hero.png`],
-    ["#top-10", `${label}-top10.png`],
+    ["#map", `${label}-hero.png`],
+    ["#top10", `${label}-top10.png`],
     ["#caliber", `${label}-caliber.png`],
     ["#contact", `${label}-contact.png`],
   ];
