@@ -1,0 +1,26 @@
+{
+  "name": "gov-ai-navigator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/place-built.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "check-copy": "node scripts/check-copy.mjs"
+  },
+  "dependencies": {
+    "@fontsource/newsreader": "^5.2.8",
+    "@fontsource/public-sans": "^5.2.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.1.0",
+    "axe-core": "^4.11.0",
+    "puppeteer-core": "^24.30.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  }
+}
