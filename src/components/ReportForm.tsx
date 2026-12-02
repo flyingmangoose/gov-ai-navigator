@@ -78,44 +78,39 @@ export function ReportForm() {
   }
 
   return (
-    <section className="paper" id="report" aria-labelledby="report-heading">
-      <div className="wrap narrow form-panel">
-        <h2 id="report-heading">Get the full report</h2>
-        <p>
-          Leave your email and I will send you the current Navigator report.
-        </p>
-        {status === "success" ? (
-          <p className="form-status" role="status">{message}</p>
-        ) : (
-          <form id="report-form" onSubmit={onSubmit} onInput={() => { touched.current = true; }} noValidate>
-            <div className="hp" aria-hidden="true">
-              <label htmlFor="company-website">Company website</label>
-              <input id="company-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
+    <div id="report">
+      <div className="eyebrow">The Navigator report</div>
+      <h3 id="report-heading">Take the full read into your next meeting</h3>
+      <p>Leave your email and I will send you the current Navigator report.</p>
+      {status === "success" ? (
+        <p className="form-status" role="status">{message}</p>
+      ) : (
+        <form id="report-form" onSubmit={onSubmit} onInput={() => { touched.current = true; }} noValidate>
+          <div className="hp" aria-hidden="true">
+            <label htmlFor="company-website">Company website</label>
+            <input id="company-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
+          </div>
+          <div className="form-fields">
+            <div>
+              <label htmlFor="given-name">First name</label>
+              <input id="given-name" name={HUBSPOT_FIELD_NAMES.firstName} type="text" autoComplete="given-name" required />
             </div>
-            <div className="name-row">
-              <div>
-                <label htmlFor="given-name">First name</label>
-                <input id="given-name" name={HUBSPOT_FIELD_NAMES.firstName} type="text" autoComplete="given-name" required />
-              </div>
-              <div>
-                <label htmlFor="family-name">Last name</label>
-                <input id="family-name" name={HUBSPOT_FIELD_NAMES.lastName} type="text" autoComplete="family-name" required />
-              </div>
+            <div>
+              <label htmlFor="family-name">Last name</label>
+              <input id="family-name" name={HUBSPOT_FIELD_NAMES.lastName} type="text" autoComplete="family-name" required />
             </div>
             <div>
               <label htmlFor="email">Email</label>
               <input id="email" name={HUBSPOT_FIELD_NAMES.email} type="email" autoComplete="email" required />
             </div>
-            <button className="btn-primary" type="submit" disabled={status === "submitting"}>
-              {status === "submitting" ? "Sending" : "Email me the report"}
+            <button className="btn solid" type="submit" disabled={status === "submitting"}>
+              {status === "submitting" ? "Sending" : "Send me the report"}
             </button>
             <p className="form-status" role="status" aria-live="polite">{message}</p>
-          </form>
-        )}
-        <p>
-          Or email <a href={`mailto:${REPORT_EMAIL}`}>{REPORT_EMAIL}</a> and I will send the report directly.
-        </p>
-      </div>
-    </section>
+          </div>
+        </form>
+      )}
+      <p>Or email <a href={`mailto:${REPORT_EMAIL}`}>{REPORT_EMAIL}</a> and I will send the report directly.</p>
+    </div>
   );
 }
