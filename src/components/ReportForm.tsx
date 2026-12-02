@@ -69,7 +69,7 @@ export function ReportForm() {
       form.reset();
       touched.current = false;
       setStatus("success");
-      setMessage("Thanks. I have your email and will send the report as soon as it is ready.");
+      setMessage("Thanks. I have your email and will send you the report.");
       track("report_form_submit");
     } catch {
       setStatus("error");
@@ -82,7 +82,7 @@ export function ReportForm() {
       <div className="wrap narrow form-panel">
         <h2 id="report-heading">Get the full report</h2>
         <p>
-          The December report is being finalized; leave your email and it will come to you as soon as it is ready.
+          Leave your email and I will send you the current Navigator report.
         </p>
         {status === "success" ? (
           <p className="form-status" role="status">{message}</p>
