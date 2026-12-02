@@ -72,7 +72,7 @@ async function audit(page, width, label) {
       hasRank: text.includes("How we rank"),
       hasCaliber: text.includes("See how Caliber works"),
       hasContact: text.includes("Talk to me before you buy"),
-      hasBook: text.includes("Book a 30-min buyer review"),
+      hasBook: text.includes("Book a 30-minute decision review"),
       hasGrok: text.includes("Grok for Government"),
       hasEleven: text.includes("ElevenLabs for Government"),
       hasBland: text.includes("Bland"),

@@ -49,7 +49,7 @@ function BuyerReview({ className, location }: { className: string; location: str
       href={BUYER_REVIEW_URL}
       onClick={() => track("buyer_review_click", { location })}
     >
-      Book a 30-min buyer review
+      Book a 30-minute decision review
     </a>
   );
 }

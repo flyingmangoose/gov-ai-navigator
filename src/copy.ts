@@ -15,7 +15,7 @@ export const READOUT =
 export const CALIBER_BODY =
   "When an agency asks me which of these products to buy, I run that decision through Caliber, the platform my team built to carry an engagement from discovery to vendor scoring to implementation health on a single record. It starts from a library of more than 1,400 government requirements across 25 functional modules, so every score traces back to the requirement that produced it and the agency ends up with a record it can hand to an auditor or a losing vendor. You will not find Caliber on this map, because it is not for sale. It is the method I use to read the map, and every agency that works with Avero gets the full benefit of it.";
 
-export const BUYER_REVIEW_URL = "https://averoadvisors.com/contact.html#write";
+export const BUYER_REVIEW_URL = "https://startatzero.averoadvisors.com/?utm_source=site&utm_medium=email&utm_campaign=decision-review&utm_content=govai-navigator";
 export const BOOK_URL = "https://startatzero.averoadvisors.com/";
 export const SPEAKING_URL = "https://verekar.com/speaking";
 export const SUBSTACK_URL = "https://avavero.substack.com";
