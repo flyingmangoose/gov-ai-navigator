@@ -1,32 +1,23 @@
-import { useMemo } from "react";
+import { useRef } from "react";
+import type { MouseEvent } from "react";
 import type { Lens } from "../copy";
+import type { QuadKey } from "../types";
 import type { Product } from "../types";
 import { Marker } from "./Marker";
 
-const PLOT_WIDTH = 62;
-const LABEL_X = 66;
+const QUAD_KEYS: QuadKey[] = ["tl", "tr", "bl", "br"];
 
-function spreadTops(points: { name: string; y: number }[]): Map<string, number> {
-  const items = points.map((point, index) => ({ ...point, index, top: 100 - point.y }));
-  items.sort((a, b) => a.top - b.top || a.index - b.index);
-  const gap = 8;
-  for (let i = 1; i < items.length; i += 1) {
-    const min = items[i - 1].top + gap;
-    if (items[i].top < min) items[i].top = min;
-  }
-  if (items.length > 0) {
-    const overflow = items[items.length - 1].top - 92;
-    if (overflow > 0) {
-      for (const item of items) item.top -= overflow;
-    }
-    if (items[0].top < 6) {
-      const shift = 6 - items[0].top;
-      const room = 92 - items[items.length - 1].top;
-      const applied = Math.min(shift, Math.max(0, room));
-      for (const item of items) item.top += applied;
+function isCrowded(products: Product[], lensId: Lens["id"]): Set<string> {
+  const crowded = new Set<string>();
+  for (const left of products) {
+    for (const right of products) {
+      if (left.name === right.name || !left.pos || !right.pos) continue;
+      const dx = ((left.pos[lensId][0] - right.pos[lensId][0]) / 100) * 280;
+      const dy = ((left.pos[lensId][1] - right.pos[lensId][1]) / 100) * 280;
+      if (Math.hypot(dx, dy) < 32) crowded.add(left.name);
     }
   }
-  return new Map(items.map((item) => [item.name, item.top]));
+  return crowded;
 }
 
 export function ScatterChart({
@@ -46,53 +37,62 @@ export function ScatterChart({
   onSelect: (name: string) => void;
   onHover: (name: string | null) => void;
 }) {
+  const plotRef = useRef<HTMLDivElement>(null);
   const plotted = products.filter((product) => product.plotted && product.pos);
-  const labeled = plotted.filter((product) => product.top10Rank != null);
-  const crowded = new Set<string>();
-  for (const left of plotted) {
-    for (const right of plotted) {
-      if (left.name === right.name || !left.pos || !right.pos) continue;
-      const dx = ((left.pos[lens.id][0] - right.pos[lens.id][0]) / 100) * 360;
-      const dy = ((left.pos[lens.id][1] - right.pos[lens.id][1]) / 100) * 560;
-      if (Math.hypot(dx, dy) < 34) crowded.add(left.name);
+  const crowded = isCrowded(plotted, lens.id);
+
+  function selectNearest(event: MouseEvent<HTMLDivElement>) {
+    const rect = plotRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const x = ((event.clientX - rect.left) / rect.width) * 100;
+    const y = ((rect.bottom - event.clientY) / rect.height) * 100;
+    let best: Product | null = null;
+    let bestDistance = 14;
+    for (const product of plotted) {
+      const [px, py] = product.pos![lens.id];
+      const distance = Math.hypot(px - x, py - y);
+      if (distance < bestDistance) {
+        best = product;
+        bestDistance = distance;
+      }
     }
+    if (best) onSelect(best.name);
   }
-  const tops = useMemo(
-    () => spreadTops(labeled.map((product) => ({ name: product.name, y: product.pos![lens.id][1] }))),
-    [labeled, lens.id],
-  );
 
   return (
-    <div className="chart-desktop">
-      <p className="axis">Vertical axis: {lens.yLabel}. Higher is up.</p>
+    <div className="chart-block">
+      <p className="axis">
+        Vertical axis: {lens.yLabel}, higher is up. Horizontal axis: {lens.xLabel}, higher is to the right.
+      </p>
       <div className="chart-canvas">
-        <div className="plot" aria-hidden="false">
-          <div className="quad" />
-          <div className="quad" />
-          <div className="quad" />
-          <div className="quad" />
+        <div
+          className="plot"
+          ref={plotRef}
+          onClick={selectNearest}
+          role="group"
+          aria-label={`${lens.question} Quadrant chart of ${plotted.length} plotted products.`}
+        >
+          {QUAD_KEYS.map((key) => (
+            <div key={key} className={`quad quad-${key}`}>
+              <span className="quad-name">{lens.quads[key].name}</span>
+            </div>
+          ))}
           {plotted.map((product) => {
             const [x, y] = product.pos![lens.id];
             const pressed = selected === product.name;
-            const near = product.top10Rank == null && (pressed || hovered === product.name);
+            const showName = pressed || hovered === product.name;
             const marker = (
               <>
                 <Marker category={product.category} categories={categories} />
-                {near && (
-                  <span className={`hover-label${x > 55 ? " left" : ""}`}>
-                    {product.shortName}
-                  </span>
+                {showName && (
+                  <span className={`hover-label${x > 58 ? " left" : ""}`}>{product.shortName}</span>
                 )}
               </>
             );
+            const style = { left: `${x}%`, top: `${100 - y}%` };
             if (crowded.has(product.name)) {
               return (
-                <span
-                  key={product.name}
-                  className={pressed ? "point on" : "point"}
-                  style={{ left: `${x}%`, top: `${100 - y}%` }}
-                  aria-hidden="true"
-                >
+                <span key={product.name} className={pressed ? "point on" : "point"} style={style} aria-hidden="true">
                   {marker}
                 </span>
               );
@@ -102,57 +102,26 @@ export function ScatterChart({
                 key={product.name}
                 type="button"
                 className={pressed ? "point on" : "point"}
-                style={{ left: `${x}%`, top: `${100 - y}%` }}
-                aria-label={`${product.name}, ${product.category}`}
+                style={style}
+                aria-label={`${product.name}, ${product.category}, score ${product.score.total} out of 10`}
                 aria-pressed={pressed}
-                onClick={() => onSelect(product.name)}
+                onMouseEnter={() => onHover(product.name)}
+                onMouseLeave={() => onHover(null)}
+                onFocus={() => onHover(product.name)}
+                onBlur={() => onHover(null)}
+                onClick={(event) => {
+                  event.stopPropagation();
+                  onSelect(product.name);
+                }}
               >
                 {marker}
               </button>
             );
           })}
         </div>
-        <svg className="leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          {labeled.map((product) => {
-            const [x, y] = product.pos![lens.id];
-            const top = tops.get(product.name) ?? 100 - y;
-            return (
-              <line
-                key={product.name}
-                x1={(x * PLOT_WIDTH) / 100}
-                y1={100 - y}
-                x2={LABEL_X}
-                y2={top}
-              />
-            );
-          })}
-        </svg>
-        <div className="label-col">
-          {labeled.map((product) => {
-            const top = tops.get(product.name) ?? 50;
-            return (
-              <button
-                key={product.name}
-                type="button"
-                className="label-btn"
-                style={{ top: `${top}%` }}
-                aria-label={`${product.name}, ${product.category}, score ${product.score.total} out of 10`}
-                aria-pressed={selected === product.name}
-                onMouseEnter={() => onHover(product.name)}
-                onMouseLeave={() => onHover(null)}
-                onFocus={() => onHover(product.name)}
-                onBlur={() => onHover(null)}
-                onClick={() => onSelect(product.name)}
-              >
-                {product.shortName}
-              </button>
-            );
-          })}
-        </div>
       </div>
-      <p className="axis">Horizontal axis: {lens.xLabel}. Higher is to the right.</p>
       <p className="meta">
-        {lens.xDesc} {lens.yDesc}
+        {lens.xDesc} {lens.yDesc} Every plotted product is on this chart. Tap or select a point for the detail.
       </p>
     </div>
   );

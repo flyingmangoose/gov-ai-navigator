@@ -30,18 +30,6 @@ const catalog = raw as Catalog;
 const products = catalog.products;
 const categories = catalog.categories;
 
-function useWide(query = "(min-width: 960px)"): boolean {
-  const [wide, setWide] = useState(() => window.matchMedia(query).matches);
-  useEffect(() => {
-    const media = window.matchMedia(query);
-    const onChange = () => setWide(media.matches);
-    onChange();
-    media.addEventListener("change", onChange);
-    return () => media.removeEventListener("change", onChange);
-  }, [query]);
-  return wide;
-}
-
 function BuyerReview({ className, location }: { className: string; location: string }) {
   return (
     <a
@@ -55,12 +43,11 @@ function BuyerReview({ className, location }: { className: string; location: str
 }
 
 export function App() {
-  const wide = useWide();
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
   const [lensId, setLensId] = useState<LensId>("readiness");
   const [selected, setSelected] = useState<string | null>(null);
-  const [detailHost, setDetailHost] = useState<"top" | "explore" | null>(null);
+  const [detailHost, setDetailHost] = useState<"top" | "explore" | "chart" | null>(null);
   const [hovered, setHovered] = useState<string | null>(null);
 
   const lens = LENSES.find((item) => item.id === lensId) ?? LENSES[0];
@@ -81,11 +68,6 @@ export function App() {
     if (selected) track("navigator_product_open", { product_name: selected });
   }, [selected]);
 
-  useEffect(() => {
-    if (!wide || detailHost !== "top" || !selected) return;
-    document.getElementById("product-detail")?.scrollIntoView({ behavior: "smooth", block: "start" });
-  }, [wide, detailHost, selected]);
-
   function chooseCategory(next: string) {
     setCategory(next);
     track("navigator_filter", { filter_type: "category", filter_value: next });
@@ -96,7 +78,7 @@ export function App() {
     track("navigator_filter", { filter_type: "lens", filter_value: next });
   }
 
-  function openProduct(name: string, host: "top" | "explore") {
+  function openProduct(name: string, host: "top" | "explore" | "chart") {
     if (selected === name && detailHost === host) {
       setSelected(null);
       setDetailHost(null);
@@ -110,7 +92,7 @@ export function App() {
 
   return (
     <>
-      <a className="skip" href="#top-10">Skip to the top 10</a>
+      <a className="skip" href="#quadrant">Skip to the quadrant</a>
       <div id="masthead">
       <header className="site-header">
         <a className="logo-link" href={HOME_URL}>
@@ -137,7 +119,7 @@ export function App() {
         <div className="wrap">
           <p className="kicker">December 2026 edition · Last reviewed: December 2026</p>
           <h1>Government AI Navigator</h1>
-          <p className="lede">{HERO_LEDE}</p>
+          <p className="lede">Independent map of 44 products for state and local government.</p>
           <div className="hero-actions">
             <a className="btn-secondary" href="#top-10">See the top 10</a>
             <BuyerReview className="btn-secondary" location="hero" />
@@ -147,6 +129,51 @@ export function App() {
       </div>
 
       <main>
+      <section className="band quadrant-section" id="quadrant" aria-labelledby="quadrant-heading">
+        <div className="wrap">
+          <h2 id="quadrant-heading" className="sr-only">Quadrant chart</h2>
+          <div className="lenses" role="tablist" aria-label="Decision lenses">
+            {LENSES.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                role="tab"
+                aria-selected={item.id === lensId}
+                className={item.id === lensId ? "lens on" : "lens"}
+                onClick={() => chooseLens(item.id)}
+              >
+                <span className="lens-q">{item.question}</span>
+                <span className="lens-title">{item.title}</span>
+              </button>
+            ))}
+          </div>
+          <ScatterChart
+            products={visible}
+            categories={categories}
+            lens={lens}
+            selected={selected}
+            hovered={hovered}
+            onSelect={(name) => openProduct(name, "chart")}
+            onHover={setHovered}
+          />
+          {unplotted.length > 0 && (
+            <p className="flag">Not yet plotted: {unplotted.map((product) => product.name).join(", ")}.</p>
+          )}
+          <div className="quad-legend">
+            {(["tl", "tr", "bl", "br"] as const).map((key) => (
+              <div key={key}>
+                <h3>{lens.quads[key].name}</h3>
+                <p>{lens.quads[key].desc}</p>
+              </div>
+            ))}
+          </div>
+          {selectedProduct && detailHost === "chart" && (
+            <ProductDetail product={selectedProduct} tie={tieText(selectedProduct, products)} />
+          )}
+          <p className="lede">{HERO_LEDE}</p>
+        </div>
+      </section>
+
       <section className="band" id="changes" aria-labelledby="changes-heading">
         <div className="wrap">
           <h2 id="changes-heading">What changed in this edition</h2>
@@ -178,14 +205,13 @@ export function App() {
           <ol className="top-list">
             {top.map((product) => {
               const tie = tieText(product, products);
-              const open = !wide && selected === product.name && detailHost === "top";
+              const open = selected === product.name && detailHost === "top";
               return (
                 <li key={product.name} className="rank-card" data-product={product.name}>
                   <button
                     type="button"
                     className="rank-btn"
                     aria-expanded={selected === product.name}
-                    aria-controls={wide ? "product-detail" : undefined}
                     onClick={() => openProduct(product.name, "top")}
                   >
                     <span className="rank-num">{product.top10Rank}</span>
@@ -213,21 +239,6 @@ export function App() {
       <section className="band" id="explore" aria-labelledby="explore-heading">
         <div className="wrap">
           <h2 id="explore-heading">Explore all {catalog.productCount}</h2>
-          <div className="lenses" role="tablist" aria-label="Decision lenses">
-            {LENSES.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                role="tab"
-                aria-selected={item.id === lensId}
-                className={item.id === lensId ? "lens on" : "lens"}
-                onClick={() => chooseLens(item.id)}
-              >
-                {item.question}
-                <span className="lens-title">{item.title}</span>
-              </button>
-            ))}
-          </div>
           <div className="toolbar">
             <label className="sr-only" htmlFor="product-search">Search products</label>
             <input
@@ -258,111 +269,38 @@ export function App() {
           </div>
           <p className="meta">Showing {visible.length} of {catalog.productCount}.</p>
 
-          <div className="chart-layout">
-            <div>
-              <ScatterChart
-                products={visible}
-                categories={categories}
-                lens={lens}
-                selected={selected}
-                hovered={hovered}
-                onSelect={(name) => openProduct(name, "explore")}
-                onHover={setHovered}
-              />
-              <div className="quad-legend">
-                {(["tl", "tr", "bl", "br"] as const).map((key) => (
-                  <div key={key}>
-                    <h3>{lens.quads[key].name}</h3>
-                    <p>{lens.quads[key].desc}</p>
-                  </div>
+          <p className="disclaimer">
+            {READOUT}{" "}
+            <ExtLink href={FEDRAMP_LIST}>FedRAMP Marketplace</ExtLink>
+            {" · "}
+            <ExtLink href={GOVRAMP_LIST}>GovRAMP product list</ExtLink>
+          </p>
+          <div className="callout">
+            <h3>Before you buy</h3>
+            <p>
+              {PHASE_ZERO.split("Start at Zero")[0]}
+              <ExtLink href={BOOK_URL}>Start at Zero</ExtLink>.
+            </p>
+          </div>
+          <div className="product-groups">
+            {visible.length === 0 && <p>No products match that search.</p>}
+            {quadrantGroups(visible, lensId).map((group) => (
+              <div key={group.key}>
+                <h3 className="group-title">
+                  {group.key === "unplotted" ? "Not yet plotted" : lens.quads[group.key].name}
+                </h3>
+                {group.items.map((product) => (
+                  <ProductRow
+                    key={product.name}
+                    product={product}
+                    categories={categories}
+                    open={selected === product.name && detailHost === "explore"}
+                    tie={tieText(product, products)}
+                    onOpen={() => openProduct(product.name, "explore")}
+                  />
                 ))}
               </div>
-              {unplotted.length > 0 && (
-                <p className="flag">
-                  Not yet plotted: {unplotted.map((product) => product.name).join(", ")}.
-                </p>
-              )}
-              <p className="disclaimer">
-                {READOUT}{" "}
-                <ExtLink href={FEDRAMP_LIST}>FedRAMP Marketplace</ExtLink>
-                {" · "}
-                <ExtLink href={GOVRAMP_LIST}>GovRAMP product list</ExtLink>
-              </p>
-              <div className="callout">
-                <h3>Before you buy</h3>
-                <p>
-                  {PHASE_ZERO.split("Start at Zero")[0]}
-                  <ExtLink href={BOOK_URL}>Start at Zero</ExtLink>.
-                </p>
-              </div>
-
-              <div className="mobile-groups">
-                {visible.length === 0 && <p>No products match that search.</p>}
-                {quadrantGroups(visible, lensId).map((group) => (
-                  <div key={group.key}>
-                    <h3 className="group-title">
-                      {group.key === "unplotted" ? "Not yet plotted" : lens.quads[group.key].name}
-                    </h3>
-                    {group.items.map((product) => (
-                      <ProductRow
-                        key={product.name}
-                        product={product}
-                        categories={categories}
-                        open={!wide && selected === product.name && detailHost === "explore"}
-                        tie={tieText(product, products)}
-                        onOpen={() => openProduct(product.name, "explore")}
-                      />
-                    ))}
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <aside className="side" id="product-detail">
-              {selectedProduct ? (
-                <ProductDetail product={selectedProduct} tie={tieText(selectedProduct, products)} />
-              ) : (
-                <div className="detail">
-                  <h3>Product detail</h3>
-                  <p>Select a product in the top 10, on the chart, or in the list.</p>
-                </div>
-              )}
-              <div className="directory">
-                <h3>All matching products</h3>
-                {categories.map((item) => {
-                  const rows = visible
-                    .filter((product) => product.category === item)
-                    .sort((a, b) => a.rankOverall - b.rankOverall);
-                  if (rows.length === 0) return null;
-                  return (
-                    <div key={item}>
-                      <p className="group-title">{item}</p>
-                      {rows.map((product) => (
-                        <button
-                          key={product.name}
-                          type="button"
-                          className="dir-btn"
-                          data-product={product.name}
-                          aria-pressed={selected === product.name}
-                          onClick={() => openProduct(product.name, "explore")}
-                          onMouseEnter={() => setHovered(product.name)}
-                          onMouseLeave={() => setHovered(null)}
-                        >
-                          <Marker category={product.category} categories={categories} />
-                          <span>
-                            <strong>{product.name}</strong>
-                            <span className="meta">
-                              {product.score.total} out of 10
-                              {product.plotted ? "" : " · Not yet plotted"}
-                            </span>
-                          </span>
-                        </button>
-                      ))}
-                    </div>
-                  );
-                })}
-              </div>
-            </aside>
+            ))}
           </div>
         </div>
       </section>
