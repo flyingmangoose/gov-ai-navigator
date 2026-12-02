@@ -3,3 +3,5 @@
 artifacts/
 public/
 *.pdf
+node_modules/
+dist/

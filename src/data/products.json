@@ -1,0 +1,2394 @@
+{
+  "edition": "December 2026",
+  "lastReviewed": "December 2026",
+  "checkedLabel": "December 2, 2026",
+  "productCount": 44,
+  "categories": [
+    "AI assistants and models",
+    "AI platforms and automation",
+    "ERP, finance and HR",
+    "CRM, workflow, records and meetings",
+    "Resident engagement and service",
+    "Permitting, property and GIS",
+    "Public safety",
+    "Specialty and AI governance"
+  ],
+  "products": [
+    {
+      "name": "Microsoft 365 Copilot (GCC, GCC High, DoD)",
+      "shortName": "M365 Copilot",
+      "vendor": "Microsoft",
+      "category": "AI assistants and models",
+      "compliance": "M365 GCC High FedRAMP Certified Rev5 Class D (High) since 2024-12-26 (FR1824057433); M365 GCC and Supporting Services GovRAMP Authorized High (2024-07-21)",
+      "complianceShort": "M365 GCC High FedRAMP Certified Rev5 Class D (High) since 2024-12-26 (FR1824057433)",
+      "price": "Sold as an add-on to M365 government plans; no public SLED price verified",
+      "releaseDate": "GPT-5.6 in GCC, GCC High and DoD: Nov 2026",
+      "sourceUrl": "https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-for-us-government-delivers-advanced-models-app-integration/4569928",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-for-us-government-delivers-advanced-models-app-integration/4569928",
+          "label": "techcommunity.microsoft.com"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/publicsectorblog/mission-forward-take-another-look-at-copilot-for-government/4574881",
+          "label": "techcommunity.microsoft.com"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR1824057433/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR1824057433/",
+          "label": "FedRAMP Marketplace FR1824057433"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 7
+      },
+      "top10Rank": 7,
+      "rankOverall": 7,
+      "buyerNote": "Copilot now runs GPT-5.6 in GCC, GCC High and DoD, and Edit with Copilot shipped across Word, Excel and PowerPoint in all three government clouds in November 2026. Compliant web search in GCC and GCC High is targeted for Q2 2027, so plan grounding around your own tenant data for now.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          86,
+          88
+        ],
+        "impact": [
+          36,
+          74
+        ],
+        "independence": [
+          20,
+          90
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Gemini for Government",
+      "shortName": "Gemini",
+      "vendor": "Google",
+      "category": "AI assistants and models",
+      "compliance": "FedRAMP 20x Pilot Class B (Low) Certified 2026-01-21 (FR2604952026). Google Workspace FedRAMP Rev5 Class D and GovRAMP Authorized High (2023-02-16)",
+      "complianceShort": "FedRAMP 20x Pilot Class B (Low) Certified 2026-01-21 (FR2604952026). Google Workspace FedRAMP Rev5 Class D and GovRAMP Authorized High (2023-02-16)",
+      "price": "Federal OneGov pricing (Nextgov reports $0.47 per agency through Nov 15, 2026; not confirmed on a Google page). Gemini for government services in preview for federal, state and local agencies",
+      "releaseDate": "Gemini for government services preview: 2026-10-20",
+      "sourceUrl": "https://www.googlecloudpresscorner.com/2026-10-20-Google-Public-Sector-Launches-Gemini-for-Government-Services",
+      "sources": [
+        {
+          "url": "https://www.googlecloudpresscorner.com/2026-10-20-Google-Public-Sector-Launches-Gemini-for-Government-Services",
+          "label": "googlecloudpresscorner.com"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2604952026/",
+          "label": "fedramp.gov"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2604952026/",
+          "label": "FedRAMP Marketplace FR2604952026"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 2,
+        "verifiedScale": 1,
+        "aiInProduction": 2,
+        "total": 7
+      },
+      "top10Rank": 10,
+      "rankOverall": 10,
+      "buyerNote": "Gemini for Government is FedRAMP certified at Class B, which is the Low baseline, so check your data classification before you put sensitive records in it. The new Gemini for government services add-on, announced in October 2026, is still in preview.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          80,
+          80
+        ],
+        "impact": [
+          38,
+          66
+        ],
+        "independence": [
+          34,
+          72
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Claude for Government",
+      "shortName": "Claude for Gov",
+      "vendor": "Anthropic",
+      "category": "AI assistants and models",
+      "compliance": "FedRAMP High via Palantir FedRAMP High boundary (PFCS-SS FR2315464863, Class D); Claude on Bedrock GovCloud and Vertex AI FedRAMP High; Claude Enterprise in process for FedRAMP 20x Moderate (Anthropic listing FR2633053633 shows Initial Implementation since 2026-09-01)",
+      "complianceShort": "FedRAMP High via Palantir FedRAMP High boundary (PFCS-SS FR2315464863, Class D)",
+      "price": "GSA agreement (Oct 27, 2026): 40% discount on Claude Enterprise, Claude for Government and the API, extended to state, local, tribal and territorial governments; no minimum spend",
+      "releaseDate": "Claude for Government GA: 2026-09-30",
+      "sourceUrl": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+          "label": "anthropic.com"
+        },
+        {
+          "url": "https://claude.com/solutions/government",
+          "label": "claude.com"
+        },
+        {
+          "url": "https://aws.amazon.com/compliance/services-in-scope/FedRAMP/amazon-bedrock-models/",
+          "label": "aws.amazon.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2315464863/",
+          "label": "FedRAMP Marketplace FR2315464863"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2633053633/",
+          "label": "FedRAMP Marketplace FR2633053633"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 3,
+        "verifiedScale": 2,
+        "aiInProduction": 2,
+        "total": 10
+      },
+      "top10Rank": 2,
+      "rankOverall": 2,
+      "buyerNote": "Claude for Government went generally available on 2026-09-30 inside a FedRAMP High boundary, and the October 2026 GSA agreement extends a 40% discount to state, local, tribal and territorial governments. Claude Enterprise is not FedRAMP authorized yet, so match the product to your data.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          78,
+          80
+        ],
+        "impact": [
+          28,
+          48
+        ],
+        "independence": [
+          74,
+          64
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "ChatGPT Enterprise and OpenAI API (FedRAMP)",
+      "shortName": "ChatGPT Enterprise",
+      "vendor": "OpenAI",
+      "category": "AI assistants and models",
+      "compliance": "FedRAMP 20x Pilot Class C (Moderate) Certified 2026-01-09 (FR2533155773). OpenAI models on Bedrock GovCloud: FedRAMP Class D (High) and IL4/IL5",
+      "complianceShort": "FedRAMP 20x Pilot Class C (Moderate) Certified 2026-01-09 (FR2533155773). OpenAI models on Bedrock GovCloud: FedRAMP Class D (High) and IL4/IL5",
+      "price": "OneGov 2.0 (Oct 1, 2026 to Dec 31, 2028): $0 license fee (normally $15 per user per month) and 50% off usage, no minimum, extended to state, local and tribal governments",
+      "releaseDate": "OneGov 2.0 announced 2026-09-10; effective 2026-10-01",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-us-government/",
+      "sources": [
+        {
+          "url": "https://openai.com/index/expanding-ai-access-us-government/",
+          "label": "openai.com"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2533155773/",
+          "label": "fedramp.gov"
+        },
+        {
+          "url": "https://openai.com/solutions/industries/government/",
+          "label": "openai.com"
+        },
+        {
+          "url": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-expands-onegov-ai-offerings-with-discounted-openais-chatgpt-09102026",
+          "label": "gsa.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2533155773/",
+          "label": "FedRAMP Marketplace FR2533155773"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 3,
+        "verifiedScale": 2,
+        "aiInProduction": 2,
+        "total": 10
+      },
+      "top10Rank": 1,
+      "rankOverall": 1,
+      "buyerNote": "Since October 1, 2026, state, local and tribal governments can get ChatGPT with no per-user license fee and 50% off usage under the OneGov 2.0 agreement, which runs through December 2028. The certified service is Moderate, not High.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          72,
+          80
+        ],
+        "impact": [
+          22,
+          42
+        ],
+        "independence": [
+          54,
+          58
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": "ChatGPT Gov has been discontinued and is no longer available.",
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Perplexity Enterprise for Government",
+      "shortName": "Perplexity",
+      "vendor": "Perplexity AI",
+      "category": "AI assistants and models",
+      "compliance": "FedRAMP 20x Class C (Moderate) Certified (FR2604643715), non-pilot record, status updated 2026-10-28",
+      "complianceShort": "FedRAMP 20x Class C (Moderate) Certified (FR2604643715), non-pilot record, status updated 2026-10-28",
+      "price": "GSA MAS / OneGov federal pricing; no SLED-specific offer verified",
+      "releaseDate": "Class C upgrade: 2026-10-28",
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2604643715/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2604643715/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2604643715/",
+          "label": "FedRAMP Marketplace FR2604643715"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 6
+      },
+      "top10Rank": null,
+      "rankOverall": 14,
+      "buyerNote": "Perplexity moved from Low to Moderate in late October 2026 under the final 2026 FedRAMP 20x rules.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          58,
+          56
+        ],
+        "impact": [
+          20,
+          44
+        ],
+        "independence": [
+          58,
+          36
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Grok for Government",
+      "shortName": "Grok for Government",
+      "vendor": "SpaceXSI (xAI)",
+      "category": "AI assistants and models",
+      "compliance": "FedRAMP Agency Authorization In Process, Rev5 Class D, since 2026-04-10 (FR2618542150). Grok 4.3, 4.6 and 4.7 on Bedrock GovCloud: FedRAMP Class D and IL4/IL5",
+      "complianceShort": "FedRAMP Agency Authorization In Process, Rev5 Class D, since 2026-04-10 (FR2618542150). Grok 4.3, 4.6 and 4.7 on Bedrock GovCloud: FedRAMP Class D and IL4/IL5",
+      "price": "GSA OneGov: $0.42 per agency for 18 months (federal)",
+      "releaseDate": "OneGov deal announced 2025-09-25",
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2618542150/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2618542150/",
+          "label": "fedramp.gov"
+        },
+        {
+          "url": "https://aws.amazon.com/compliance/services-in-scope/FedRAMP/amazon-bedrock-models/",
+          "label": "aws.amazon.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2618542150/",
+          "label": "FedRAMP Marketplace FR2618542150"
+        }
+      ],
+      "score": {
+        "buyability": 1,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 32,
+      "buyerNote": "Grok for Government is in process for FedRAMP High, not certified. Agencies that need an authorized path today can reach Grok models through AWS GovCloud.",
+      "newThisEdition": true,
+      "plotted": false,
+      "pos": null,
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Amazon Bedrock (GovCloud)",
+      "shortName": "Amazon Bedrock",
+      "vendor": "Amazon Web Services",
+      "category": "AI platforms and automation",
+      "compliance": "AWS GovCloud FedRAMP Rev5 Class D (F1603047866); GovRAMP Authorized High (HIA). Per-model status table updated 2026-11-13",
+      "complianceShort": "AWS GovCloud FedRAMP Rev5 Class D (F1603047866)",
+      "price": "Pay per use; multi-model",
+      "releaseDate": "OpenAI GPT models FedRAMP High in GovCloud: 2026-06-25; Claude Fable 5.2 in GovCloud: 2026-11-09",
+      "sourceUrl": "https://aws.amazon.com/compliance/services-in-scope/FedRAMP/amazon-bedrock-models/",
+      "sources": [
+        {
+          "url": "https://aws.amazon.com/compliance/services-in-scope/FedRAMP/amazon-bedrock-models/",
+          "label": "aws.amazon.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/F1603047866/",
+          "label": "FedRAMP Marketplace F1603047866"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 7
+      },
+      "top10Rank": 6,
+      "rankOverall": 6,
+      "buyerNote": "Bedrock in GovCloud now covers models from seven families at the High baseline, including OpenAI and xAI, so model choice no longer forces a cloud change. Check each model on the AWS status table, because coverage still differs by model.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          80,
+          74
+        ],
+        "impact": [
+          56,
+          62
+        ],
+        "independence": [
+          56,
+          76
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Palantir AIP",
+      "shortName": "Palantir AIP",
+      "vendor": "Palantir Technologies",
+      "category": "AI platforms and automation",
+      "compliance": "Palantir Federal Cloud Service FedRAMP Rev5 Class D Certified 2024-11-19 (FR2434554673)",
+      "complianceShort": "Palantir Federal Cloud Service FedRAMP Rev5 Class D Certified 2024-11-19 (FR2434554673)",
+      "price": "Enterprise contract",
+      "releaseDate": null,
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2434554673/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2434554673/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2434554673/",
+          "label": "FedRAMP Marketplace FR2434554673"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 6
+      },
+      "top10Rank": null,
+      "rankOverall": 13,
+      "buyerNote": "High, federal-first.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          52,
+          86
+        ],
+        "impact": [
+          84,
+          80
+        ],
+        "independence": [
+          18,
+          58
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Appian Government Cloud",
+      "shortName": "Appian Government Cloud",
+      "vendor": "Appian",
+      "category": "AI platforms and automation",
+      "compliance": "FedRAMP Rev5 Class D Certified 2025-04-03 (FR2318051429); Appian Cloud GovRAMP Authorized Moderate (2023-01-04)",
+      "complianceShort": "FedRAMP Rev5 Class D Certified 2025-04-03 (FR2318051429)",
+      "price": "Enterprise subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2318051429/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2318051429/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2318051429/",
+          "label": "FedRAMP Marketplace FR2318051429"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 1,
+        "total": 6
+      },
+      "top10Rank": null,
+      "rankOverall": 12,
+      "buyerNote": "High plus GovRAMP Moderate; AI boundary claim not re-verified.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          78,
+          76
+        ],
+        "impact": [
+          74,
+          74
+        ],
+        "independence": [
+          30,
+          70
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "UiPath Automation Cloud Public Sector",
+      "shortName": "UiPath",
+      "vendor": "UiPath",
+      "category": "AI platforms and automation",
+      "compliance": "FedRAMP Rev5 Class C Certified 2024-03-20 (FR2132958724); GovRAMP Authorized Moderate (2025-03-18)",
+      "complianceShort": "FedRAMP Rev5 Class C Certified 2024-03-20 (FR2132958724)",
+      "price": "Subscription",
+      "releaseDate": "Agentic AI in on-prem Automation Suite for public sector: May 2026",
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2132958724/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2132958724/",
+          "label": "fedramp.gov"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2132958724/",
+          "label": "FedRAMP Marketplace FR2132958724"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 7
+      },
+      "top10Rank": 8,
+      "rankOverall": 8,
+      "buyerNote": "Class C and GovRAMP Authorized.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          80,
+          64
+        ],
+        "impact": [
+          60,
+          64
+        ],
+        "independence": [
+          40,
+          72
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "ElevenLabs for Government",
+      "shortName": "ElevenLabs for Government",
+      "vendor": "ElevenLabs",
+      "category": "AI platforms and automation",
+      "compliance": "FedRAMP 20x Class A Certified 2026-09-23 (FR2628647238)",
+      "complianceShort": "FedRAMP 20x Class A Certified 2026-09-23 (FR2628647238)",
+      "price": "Usage based",
+      "releaseDate": "FedRAMP Class A: 2026-09-23",
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2628647238/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2628647238/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2628647238/",
+          "label": "FedRAMP Marketplace FR2628647238"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 21,
+      "buyerNote": "ElevenLabs reached FedRAMP 20x Class A on 2026-09-23 for its voice agents and speech APIs, which matters for multilingual 311 and phone lines. Class A is an entry tier, so confirm it fits the data the line will touch.",
+      "newThisEdition": true,
+      "plotted": false,
+      "pos": null,
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Bland",
+      "shortName": "Bland",
+      "vendor": "Bland AI",
+      "category": "AI platforms and automation",
+      "compliance": "FedRAMP 20x Class C (Moderate) Certified 2026-11-17 (FR2628647242)",
+      "complianceShort": "FedRAMP 20x Class C (Moderate) Certified 2026-11-17 (FR2628647242)",
+      "price": "Not public",
+      "releaseDate": "FedRAMP Class C: 2026-11-17",
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2628647242/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2628647242/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2628647242/",
+          "label": "FedRAMP Marketplace FR2628647242"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 0,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 17,
+      "buyerNote": "Class C voice agents; no SLED evidence yet.",
+      "newThisEdition": true,
+      "plotted": false,
+      "pos": null,
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Tyler Technologies (Tyler AI)",
+      "shortName": "Tyler AI",
+      "vendor": "Tyler Technologies",
+      "category": "ERP, finance and HR",
+      "compliance": "Tyler Federal Cloud Platform FedRAMP Rev5 Class C Certified 2026-08-25 (FR2220654178); State Regulatory Platform Suite GovRAMP Progressing. Tyler has not stated Tyler AI runs inside TFCP",
+      "complianceShort": "Tyler Federal Cloud Platform FedRAMP Rev5 Class C Certified 2026-08-25 (FR2220654178)",
+      "price": "Sold within Tyler products",
+      "releaseDate": "Tyler Foundry / Tyler AI update: 2026-12-01",
+      "sourceUrl": "https://investors.tylertech.com/news/news-details/2026/Tyler-Technologies-Builds-on-Growing-Adoption-of-Tyler-AI-Across-the-Public-Sector/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.tylertech.com/news/news-details/2026/Tyler-Technologies-Builds-on-Growing-Adoption-of-Tyler-AI-Across-the-Public-Sector/default.aspx",
+          "label": "investors.tylertech.com"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2220654178/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2220654178/",
+          "label": "FedRAMP Marketplace FR2220654178"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 3,
+        "verifiedScale": 2,
+        "aiInProduction": 2,
+        "total": 9
+      },
+      "top10Rank": 3,
+      "rankOverall": 3,
+      "buyerNote": "Tyler reports about 300 deals with AI so far and a Resident AI Assistant live in 11 states, and its federal cloud platform earned FedRAMP Moderate in August 2026. Ask Tyler in writing which AI features run inside an authorized boundary.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          92,
+          60
+        ],
+        "impact": [
+          82,
+          80
+        ],
+        "independence": [
+          18,
+          90
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "CGI Advantage",
+      "shortName": "CGI Advantage",
+      "vendor": "CGI",
+      "category": "ERP, finance and HR",
+      "compliance": "CGI Advantage Cloud GovRAMP Authorized Moderate (2024-09-09)",
+      "complianceShort": "CGI Advantage Cloud GovRAMP Authorized Moderate (2024-09-09)",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://govramp.org/product-list/",
+      "sources": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 0,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 29,
+      "buyerNote": "GovRAMP Authorized ERP; AI not productized.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          74,
+          58
+        ],
+        "impact": [
+          84,
+          72
+        ],
+        "independence": [
+          24,
+          76
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Oracle Fusion Cloud (Government)",
+      "shortName": "Oracle Fusion",
+      "vendor": "Oracle",
+      "category": "ERP, finance and HR",
+      "compliance": "Fusion Cloud FedRAMP Rev5 Class C (F1603257882); OCI Government Cloud Class D; Oracle Fusion Cloud GovRAMP Authorized Moderate (2026-05-03)",
+      "complianceShort": "Fusion Cloud FedRAMP Rev5 Class C (F1603257882)",
+      "price": "Subscription",
+      "releaseDate": "Fusion Agentic Applications: 2026-03-24",
+      "sourceUrl": "https://www.oracle.com/news/announcement/oracle-introduces-fusion-agentic-applications-2026-03-24/",
+      "sources": [
+        {
+          "url": "https://www.oracle.com/news/announcement/oracle-introduces-fusion-agentic-applications-2026-03-24/",
+          "label": "oracle.com"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR1900048743/",
+          "label": "fedramp.gov"
+        },
+        {
+          "url": "https://www.oracle.com/news/announcement/ai-world-oracle-expands-fusion-data-intelligence-with-new-deep-insight-agents-operational-analytics-and-ai-capabilities-2026-10-27/",
+          "label": "oracle.com"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/F1603257882/",
+          "label": "FedRAMP Marketplace F1603257882"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 1,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 19,
+      "buyerNote": "Authorized platforms; agent boundary per SKU.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          76,
+          74
+        ],
+        "impact": [
+          88,
+          80
+        ],
+        "independence": [
+          28,
+          84
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "SAP (Joule)",
+      "shortName": "SAP",
+      "vendor": "SAP / SAP NS2",
+      "category": "ERP, finance and HR",
+      "compliance": "SAP NS2 Cloud Intelligent Enterprise FedRAMP Class C and GovRAMP Authorized Moderate (2023-12-04)",
+      "complianceShort": "SAP NS2 Cloud Intelligent Enterprise FedRAMP Class C and GovRAMP Authorized Moderate (2023-12-04)",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://govramp.org/product-list/",
+      "sources": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        },
+        {
+          "url": "https://sapns2.com/looking-ahead-sap-ns2-vision-for-2026/",
+          "label": "sapns2.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 0,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 30,
+      "buyerNote": "Authorized platform; Joule in gov boundary unconfirmed.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          64,
+          62
+        ],
+        "impact": [
+          86,
+          72
+        ],
+        "independence": [
+          30,
+          80
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Workday Government",
+      "shortName": "Workday Government",
+      "vendor": "Workday",
+      "category": "ERP, finance and HR",
+      "compliance": "Workday Government Cloud FedRAMP Rev5 Class C Certified 2022-07-11 (FR2103344623)",
+      "complianceShort": "Workday Government Cloud FedRAMP Rev5 Class C Certified 2022-07-11 (FR2103344623)",
+      "price": "Subscription",
+      "releaseDate": "PAR Agent unveiled 2026-04-28 (federal)",
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2103344623/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2103344623/",
+          "label": "fedramp.gov"
+        },
+        {
+          "url": "https://www.workday.com/en-us/solutions/industries/public-sector/workday-government-cloud.html",
+          "label": "workday.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2103344623/",
+          "label": "FedRAMP Marketplace FR2103344623"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 1,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 31,
+      "buyerNote": "FedRAMP Class C; agent features early access.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          74,
+          66
+        ],
+        "impact": [
+          76,
+          70
+        ],
+        "independence": [
+          34,
+          72
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "OpenGov Public Service Platform",
+      "shortName": "OpenGov",
+      "vendor": "OpenGov",
+      "category": "ERP, finance and HR",
+      "compliance": "GovRAMP Pending (Moderate): under PMO review",
+      "complianceShort": "GovRAMP Pending (Moderate): under PMO review",
+      "price": "Subscription",
+      "releaseDate": "AI-native Public Service Platform: 2026-04-29",
+      "sourceUrl": "https://opengov.com/newsroom/opengov-brings-ai-to-local-and-state-government/",
+      "sources": [
+        {
+          "url": "https://opengov.com/newsroom/opengov-brings-ai-to-local-and-state-government/",
+          "label": "opengov.com"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 1,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 34,
+      "buyerNote": "Pending GovRAMP; AI GA.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          76,
+          58
+        ],
+        "impact": [
+          50,
+          60
+        ],
+        "independence": [
+          56,
+          60
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Salesforce Government Cloud Plus (Agentforce)",
+      "shortName": "Salesforce",
+      "vendor": "Salesforce",
+      "category": "CRM, workflow, records and meetings",
+      "compliance": "Government Cloud Plus FedRAMP Rev5 Class D (FR2003061248); GovRAMP High Pending",
+      "complianceShort": "Government Cloud Plus FedRAMP Rev5 Class D (FR2003061248)",
+      "price": "Subscription",
+      "releaseDate": "Agentforce IL5 in Missionforce National Security: 2026-08-05",
+      "sourceUrl": "https://www.salesforce.com/news/press-releases/2026/08/05/dow-agentforce-mission-readiness/",
+      "sources": [
+        {
+          "url": "https://www.salesforce.com/news/press-releases/2026/08/05/dow-agentforce-mission-readiness/",
+          "label": "salesforce.com"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2003061248/",
+          "label": "FedRAMP Marketplace FR2003061248"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 2,
+        "verifiedScale": 1,
+        "aiInProduction": 2,
+        "total": 7
+      },
+      "top10Rank": null,
+      "rankOverall": 11,
+      "buyerNote": "High platform; GovRAMP pending; named state deployment.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          78,
+          76
+        ],
+        "impact": [
+          68,
+          76
+        ],
+        "independence": [
+          24,
+          80
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "ServiceNow (Government Community Cloud)",
+      "shortName": "ServiceNow",
+      "vendor": "ServiceNow",
+      "category": "CRM, workflow, records and meetings",
+      "compliance": "Government Community Cloud FedRAMP Rev5 Class D (F1305072116)",
+      "complianceShort": "Government Community Cloud FedRAMP Rev5 Class D (F1305072116)",
+      "price": "OneGov: up to 70% off ITSM Pro/Pro Plus for federal agencies through Sep 2028",
+      "releaseDate": null,
+      "sourceUrl": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-servicenow-strike-landmark-onegov-deal-09032025",
+      "sources": [
+        {
+          "url": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-servicenow-strike-landmark-onegov-deal-09032025",
+          "label": "gsa.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/F1305072116/",
+          "label": "FedRAMP Marketplace F1305072116"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 22,
+      "buyerNote": "High platform; federal-first pricing.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          80,
+          76
+        ],
+        "impact": [
+          62,
+          76
+        ],
+        "independence": [
+          28,
+          82
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Laserfiche AI",
+      "shortName": "Laserfiche AI",
+      "vendor": "Laserfiche",
+      "category": "CRM, workflow, records and meetings",
+      "compliance": "Laserfiche Cloud with Enterprise Security: GovRAMP Pending (Moderate), under PMO review",
+      "complianceShort": "Laserfiche Cloud with Enterprise Security: GovRAMP Pending (Moderate), under PMO review",
+      "price": "Subscription",
+      "releaseDate": "AI Agents: 2026-04-28",
+      "sourceUrl": "https://www.laserfiche.com/resources/press-center/press/laserfiche-introduces-ai-agents/",
+      "sources": [
+        {
+          "url": "https://www.laserfiche.com/resources/press-center/press/laserfiche-introduces-ai-agents/",
+          "label": "laserfiche.com"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 1,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 33,
+      "buyerNote": "Pending GovRAMP.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          62,
+          42
+        ],
+        "impact": [
+          40,
+          48
+        ],
+        "independence": [
+          28,
+          72
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Zoom AI Companion (Zoom for Government)",
+      "shortName": "Zoom AI",
+      "vendor": "Zoom",
+      "category": "CRM, workflow, records and meetings",
+      "compliance": "Zoom for Government FedRAMP Rev5 Class C (FR1825941347A); GovRAMP Authorized Moderate (2025-02-10)",
+      "complianceShort": "Zoom for Government FedRAMP Rev5 Class C (FR1825941347A)",
+      "price": "Included with paid Zoom for Government accounts",
+      "releaseDate": null,
+      "sourceUrl": "https://news.zoom.com/zoom-for-government-platform-expands-with-zoom-ai-companion-receives-fedramp-jab-authorization/",
+      "sources": [
+        {
+          "url": "https://news.zoom.com/zoom-for-government-platform-expands-with-zoom-ai-companion-receives-fedramp-jab-authorization/",
+          "label": "news.zoom.com"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        },
+        {
+          "url": "https://news.zoom.com/zoomtopia-2026-ai/",
+          "label": "news.zoom.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR1825941347A/",
+          "label": "FedRAMP Marketplace FR1825941347A"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 7
+      },
+      "top10Rank": 9,
+      "rankOverall": 9,
+      "buyerNote": "Authorized on both programs.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          84,
+          38
+        ],
+        "impact": [
+          16,
+          40
+        ],
+        "independence": [
+          36,
+          80
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Granicus GXA",
+      "shortName": "Granicus GXA",
+      "vendor": "Granicus",
+      "category": "Resident engagement and service",
+      "compliance": "GovDelivery Communications Cloud FedRAMP Rev5 Class C (F1311252652); GXA boundary not stated",
+      "complianceShort": "GovDelivery Communications Cloud FedRAMP Rev5 Class C (F1311252652)",
+      "price": "Subscription",
+      "releaseDate": "GXA workflow agents previewed Jan 2026",
+      "sourceUrl": "https://granicus.com/press-release/granicus-expands-gxa-as-adoption-accelerates-across-governments-driven-by-proven-outcomes/",
+      "sources": [
+        {
+          "url": "https://granicus.com/press-release/granicus-expands-gxa-as-adoption-accelerates-across-governments-driven-by-proven-outcomes/",
+          "label": "granicus.com"
+        },
+        {
+          "url": "https://granicus.com/blog/granicus-january-2026-semiannual-update-ai-agents-and-federal-cloud-solutions/",
+          "label": "granicus.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/F1311252652/",
+          "label": "FedRAMP Marketplace F1311252652"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 6
+      },
+      "top10Rank": null,
+      "rankOverall": 16,
+      "buyerNote": "FedRAMP platform; GXA boundary unstated.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          86,
+          48
+        ],
+        "impact": [
+          30,
+          62
+        ],
+        "independence": [
+          38,
+          76
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "CivicPlus Agent and CivicPlus Intelligence",
+      "shortName": "CivicPlus",
+      "vendor": "CivicPlus",
+      "category": "Resident engagement and service",
+      "compliance": "Several CivicPlus products GovRAMP Ready (Moderate/Low); Agent not separately listed",
+      "complianceShort": "Several CivicPlus products GovRAMP Ready (Moderate/Low)",
+      "price": "Subscription",
+      "releaseDate": "CivicPlus Agent launched ~Jan 2026",
+      "sourceUrl": "https://www.civicplus.com/news/nn/civicplus-agent-adoption-grows-as-local-governments-embrace-ai-powered-self-service/",
+      "sources": [
+        {
+          "url": "https://www.civicplus.com/news/nn/civicplus-agent-adoption-grows-as-local-governments-embrace-ai-powered-self-service/",
+          "label": "civicplus.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 3,
+        "verifiedScale": 1,
+        "aiInProduction": 2,
+        "total": 8
+      },
+      "top10Rank": 5,
+      "rankOverall": 5,
+      "buyerNote": "Large SLED base; agent adoption published.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          76,
+          40
+        ],
+        "impact": [
+          26,
+          44
+        ],
+        "independence": [
+          50,
+          52
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Citibot",
+      "shortName": "Citibot",
+      "vendor": "Citibot",
+      "category": "Resident engagement and service",
+      "compliance": "No FedRAMP or GovRAMP listing",
+      "complianceShort": "No FedRAMP or GovRAMP listing",
+      "price": "Via Carahsoft (SEWP V, Texas DIR)",
+      "releaseDate": null,
+      "sourceUrl": "https://www.carahsoft.com/citibot",
+      "sources": [
+        {
+          "url": "https://www.carahsoft.com/citibot",
+          "label": "carahsoft.com"
+        },
+        {
+          "url": "https://www.carahsoft.com/citibot/contracts",
+          "label": "carahsoft.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 36,
+      "buyerNote": "Cooperative path, no registry.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          80,
+          30
+        ],
+        "impact": [
+          14,
+          40
+        ],
+        "independence": [
+          62,
+          40
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Polco (Polly)",
+      "shortName": "Polco",
+      "vendor": "Polco",
+      "category": "Resident engagement and service",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://www.polco.us/",
+      "sources": [
+        {
+          "url": "https://www.polco.us/",
+          "label": "polco.us"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 3,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 28,
+      "buyerNote": "Large base; no registry.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          78,
+          34
+        ],
+        "impact": [
+          20,
+          44
+        ],
+        "independence": [
+          60,
+          50
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "PublicInput",
+      "shortName": "PublicInput",
+      "vendor": "PublicInput",
+      "category": "Resident engagement and service",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://publicinput.com/",
+      "sources": [
+        {
+          "url": "https://publicinput.com/",
+          "label": "publicinput.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 1,
+        "total": 2
+      },
+      "top10Rank": null,
+      "rankOverall": 44,
+      "buyerNote": "No published scale.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          70,
+          28
+        ],
+        "impact": [
+          16,
+          38
+        ],
+        "independence": [
+          64,
+          34
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Zencity",
+      "shortName": "Zencity",
+      "vendor": "Zencity",
+      "category": "Resident engagement and service",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://zencity.io/",
+      "sources": [
+        {
+          "url": "https://zencity.io/",
+          "label": "zencity.io"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 2,
+        "verifiedScale": 1,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 26,
+      "buyerNote": "Published base.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          72,
+          50
+        ],
+        "impact": [
+          20,
+          54
+        ],
+        "independence": [
+          60,
+          56
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Polimorphic",
+      "shortName": "Polimorphic",
+      "vendor": "Polimorphic",
+      "category": "Resident engagement and service",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-$18.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI",
+      "sources": [
+        {
+          "url": "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-$18.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI",
+          "label": "businesswire.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 2,
+        "verifiedScale": 1,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 25,
+      "buyerNote": "Published base.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          58,
+          54
+        ],
+        "impact": [
+          52,
+          58
+        ],
+        "independence": [
+          54,
+          54
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Madison AI",
+      "shortName": "Madison AI",
+      "vendor": "Madison AI",
+      "category": "Resident engagement and service",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://www.madisonai.com/",
+      "sources": [
+        {
+          "url": "https://www.madisonai.com/",
+          "label": "madisonai.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 2,
+        "verifiedScale": 1,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 24,
+      "buyerNote": "80+ governments.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          52,
+          52
+        ],
+        "impact": [
+          50,
+          54
+        ],
+        "independence": [
+          58,
+          50
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Accela CivicAI",
+      "shortName": "Accela CivicAI",
+      "vendor": "Accela",
+      "category": "Permitting, property and GIS",
+      "compliance": "Accela Civic Platform GovRAMP Progressing (Moderate)",
+      "complianceShort": "Accela Civic Platform GovRAMP Progressing (Moderate)",
+      "price": "Subscription",
+      "releaseDate": "Civira AI acquisition: 2026-07-08",
+      "sourceUrl": "https://www.accela.com/press-releases/accela-acquires-civira-ai-platform/",
+      "sources": [
+        {
+          "url": "https://www.accela.com/press-releases/accela-acquires-civira-ai-platform/",
+          "label": "accela.com"
+        },
+        {
+          "url": "https://www.accela.com/civicai/",
+          "label": "accela.com"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 1,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 23,
+      "buyerNote": "Progressing GovRAMP.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          76,
+          50
+        ],
+        "impact": [
+          54,
+          56
+        ],
+        "independence": [
+          56,
+          58
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "CodeComply",
+      "shortName": "CodeComply",
+      "vendor": "CodeComply.AI (via CivicPlus)",
+      "category": "Permitting, property and GIS",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Texas cooperative contract 2025-059 through Sep 30, 2027; published pricing from $3,000 per user per year",
+      "releaseDate": null,
+      "sourceUrl": "https://www.civicplus.com/community-development/codecomply/",
+      "sources": [
+        {
+          "url": "https://www.civicplus.com/community-development/codecomply/",
+          "label": "civicplus.com"
+        },
+        {
+          "url": "https://www.civicplus.com/news/nn/civicplus-brings-ai-building-plan-review-codecomply-ai/",
+          "label": "civicplus.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 38,
+      "buyerNote": "Cooperative contract.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          70,
+          36
+        ],
+        "impact": [
+          26,
+          54
+        ],
+        "independence": [
+          62,
+          34
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Esri ArcGIS (AI assistants)",
+      "shortName": "Esri ArcGIS",
+      "vendor": "Esri",
+      "category": "Permitting, property and GIS",
+      "compliance": "ArcGIS Online FedRAMP Rev5 Class C (FR1811073663A); AI Assistants listed as Beta, outside FedRAMP scope",
+      "complianceShort": "ArcGIS Online FedRAMP Rev5 Class C (FR1811073663A)",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://content.esri.com/resources/enterprisegis/esri_fedramp_authorized_services.pdf",
+      "sources": [
+        {
+          "url": "https://content.esri.com/resources/enterprisegis/esri_fedramp_authorized_services.pdf",
+          "label": "content.esri.com"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR1811073663A/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR1811073663A/",
+          "label": "FedRAMP Marketplace FR1811073663A"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 1,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 18,
+      "buyerNote": "Assistants in beta, outside scope.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          90,
+          80
+        ],
+        "impact": [
+          80,
+          82
+        ],
+        "independence": [
+          20,
+          92
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Just Appraised",
+      "shortName": "Just Appraised",
+      "vendor": "Just Appraised",
+      "category": "Permitting, property and GIS",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Subscription",
+      "releaseDate": null,
+      "sourceUrl": "https://www.justappraised.com/",
+      "sources": [
+        {
+          "url": "https://www.justappraised.com/",
+          "label": "justappraised.com"
+        },
+        {
+          "url": "https://www.erepublic.com/company/press/government-technologys-2026-govtech-100-highlights-a-market-ready-to-scale/",
+          "label": "erepublic.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 3
+      },
+      "top10Rank": null,
+      "rankOverall": 43,
+      "buyerNote": "Niche.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          34,
+          28
+        ],
+        "impact": [
+          30,
+          46
+        ],
+        "independence": [
+          66,
+          26
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Mark43 (ReportAI, BriefAI)",
+      "shortName": "Mark43",
+      "vendor": "Mark43",
+      "category": "Public safety",
+      "compliance": "Mark43 Public Safety Platform FedRAMP Rev5 Class D Certified 2024-05-06 (FR2235965777); GovRAMP Authorized High (2023-10-02)",
+      "complianceShort": "Mark43 Public Safety Platform FedRAMP Rev5 Class D Certified 2024-05-06 (FR2235965777)",
+      "price": "Subscription",
+      "releaseDate": "ReportAI and BriefAI GA: 2026-04-28; ForceMetrics acquired 2026-09-28",
+      "sourceUrl": "https://mark43.com/press/mark43-sets-the-standard-for-responsible-ai-in-public-safety-with-reportai-and-briefai/",
+      "sources": [
+        {
+          "url": "https://mark43.com/press/mark43-sets-the-standard-for-responsible-ai-in-public-safety-with-reportai-and-briefai/",
+          "label": "mark43.com"
+        },
+        {
+          "url": "https://mark43.com/",
+          "label": "mark43.com"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2235965777/",
+          "label": "fedramp.gov"
+        },
+        {
+          "url": "https://mark43.com/press/mark43-acquires-forcemetrics/",
+          "label": "mark43.com"
+        },
+        {
+          "url": "https://www.forcemetrics.com/news/2026-govtech100",
+          "label": "forcemetrics.com"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2235965777/",
+          "label": "FedRAMP Marketplace FR2235965777"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 3,
+        "sledAccess": 2,
+        "verifiedScale": 1,
+        "aiInProduction": 2,
+        "total": 8
+      },
+      "top10Rank": 4,
+      "rankOverall": 4,
+      "buyerNote": "High on both programs; AI GA.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          74,
+          58
+        ],
+        "impact": [
+          74,
+          76
+        ],
+        "independence": [
+          44,
+          62
+        ]
+      },
+      "alsoIncludes": "ForceMetrics is now part of Mark43, acquired 2026-09-28.",
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Axon Draft One",
+      "shortName": "Axon Draft One",
+      "vendor": "Axon",
+      "category": "Public safety",
+      "compliance": "US Axon FedCloud High FedRAMP Rev5 Class D (FR1703752011); Axon Cloud Services GovRAMP Progressing and Pending (Moderate). Draft One boundary not stated",
+      "complianceShort": "US Axon FedCloud High FedRAMP Rev5 Class D (FR1703752011)",
+      "price": "Add-on to Axon Evidence",
+      "releaseDate": null,
+      "sourceUrl": "https://www.axon.com/products/draft-one",
+      "sources": [
+        {
+          "url": "https://www.axon.com/products/draft-one",
+          "label": "axon.com"
+        },
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR1703752011/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR1703752011/",
+          "label": "FedRAMP Marketplace FR1703752011"
+        },
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 20,
+      "buyerNote": "Platform authorized; product boundary unclear.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          82,
+          44
+        ],
+        "impact": [
+          28,
+          64
+        ],
+        "independence": [
+          20,
+          80
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Flock Safety",
+      "shortName": "Flock Safety",
+      "vendor": "Flock Safety",
+      "category": "Public safety",
+      "compliance": "Flock Safety Platform FedRAMP 20x Pilot Class B (Low) Certified 2025-07-25 (FR2527955211)",
+      "complianceShort": "Flock Safety Platform FedRAMP 20x Pilot Class B (Low) Certified 2025-07-25 (FR2527955211)",
+      "price": "Cooperative purchasing common",
+      "releaseDate": null,
+      "sourceUrl": "https://www.fedramp.gov/marketplace/products/FR2527955211/",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2527955211/",
+          "label": "fedramp.gov"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://www.fedramp.gov/marketplace/products/FR2527955211/",
+          "label": "FedRAMP Marketplace FR2527955211"
+        }
+      ],
+      "score": {
+        "buyability": 2,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 6
+      },
+      "top10Rank": null,
+      "rankOverall": 15,
+      "buyerNote": "Class B.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          86,
+          40
+        ],
+        "impact": [
+          26,
+          58
+        ],
+        "independence": [
+          16,
+          84
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Hayden AI",
+      "shortName": "Hayden AI",
+      "vendor": "Hayden AI",
+      "category": "Public safety",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Contract",
+      "releaseDate": null,
+      "sourceUrl": "https://www.hayden.ai/",
+      "sources": [
+        {
+          "url": "https://www.hayden.ai/",
+          "label": "hayden.ai"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 3
+      },
+      "top10Rank": null,
+      "rankOverall": 42,
+      "buyerNote": "No registry.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          72,
+          42
+        ],
+        "impact": [
+          42,
+          62
+        ],
+        "independence": [
+          48,
+          42
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Peregrine",
+      "shortName": "Peregrine",
+      "vendor": "Peregrine Technologies",
+      "category": "Public safety",
+      "compliance": "GovRAMP Progressing (Moderate)",
+      "complianceShort": "GovRAMP Progressing (Moderate)",
+      "price": "Contract",
+      "releaseDate": null,
+      "sourceUrl": "https://govramp.org/product-list/",
+      "sources": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "govramp.org"
+        }
+      ],
+      "registryLinks": [
+        {
+          "url": "https://govramp.org/product-list/",
+          "label": "GovRAMP product list"
+        }
+      ],
+      "score": {
+        "buyability": 1,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 35,
+      "buyerNote": "Progressing.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          36,
+          40
+        ],
+        "impact": [
+          48,
+          60
+        ],
+        "independence": [
+          62,
+          36
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "CentralSquare (Centerline AI)",
+      "shortName": "CentralSquare",
+      "vendor": "CentralSquare",
+      "category": "Public safety",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Free for a limited period with cloud migrations; purchasable otherwise",
+      "releaseDate": "Centerline AI for Public Administration: 2026-08-20",
+      "sourceUrl": "https://www.centralsquare.com/news-and-events/press/centralsquare-expands-centerline-ai-to-public-administration-turning-documentation-into-step-by-step-guidance",
+      "sources": [
+        {
+          "url": "https://www.centralsquare.com/news-and-events/press/centralsquare-expands-centerline-ai-to-public-administration-turning-documentation-into-step-by-step-guidance",
+          "label": "centralsquare.com"
+        },
+        {
+          "url": "https://www.centralsquare.com/",
+          "label": "centralsquare.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 3,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 5
+      },
+      "top10Rank": null,
+      "rankOverall": 27,
+      "buyerNote": "Large base, no registry.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          84,
+          66
+        ],
+        "impact": [
+          70,
+          70
+        ],
+        "independence": [
+          32,
+          74
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Cardinality.ai",
+      "shortName": "Cardinality.ai",
+      "vendor": "Cardinality.ai",
+      "category": "Specialty and AI governance",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Available through GSA (vendor statement)",
+      "releaseDate": null,
+      "sourceUrl": "https://www.cardyai.com/news",
+      "sources": [
+        {
+          "url": "https://www.cardyai.com/news",
+          "label": "cardyai.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 3
+      },
+      "top10Rank": null,
+      "rankOverall": 40,
+      "buyerNote": "",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          38,
+          42
+        ],
+        "impact": [
+          56,
+          66
+        ],
+        "independence": [
+          56,
+          44
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Ellucian Student",
+      "shortName": "Ellucian Student",
+      "vendor": "Ellucian",
+      "category": "Specialty and AI governance",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Subscription",
+      "releaseDate": "Ellucian Student: 2026-04-21",
+      "sourceUrl": "https://www.ellucian.com/newsroom/ellucian-student-arrives-unified-ai-platform-built-future-higher-education",
+      "sources": [
+        {
+          "url": "https://www.ellucian.com/newsroom/ellucian-student-arrives-unified-ai-platform-built-future-higher-education",
+          "label": "ellucian.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 1,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 3
+      },
+      "top10Rank": null,
+      "rankOverall": 41,
+      "buyerNote": "",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          86,
+          72
+        ],
+        "impact": [
+          82,
+          80
+        ],
+        "independence": [
+          20,
+          88
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Civic Marketplace",
+      "shortName": "Civic Marketplace",
+      "vendor": "Civic Marketplace",
+      "category": "Specialty and AI governance",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Free for SLED entities",
+      "releaseDate": "AI connectors: 2026-08-27",
+      "sourceUrl": "https://www.civicmarketplace.com/news/civic-marketplace-connectors-bring-local-government-procurement-into-claude-chatgpt-and-copilot",
+      "sources": [
+        {
+          "url": "https://www.civicmarketplace.com/news/civic-marketplace-connectors-bring-local-government-procurement-into-claude-chatgpt-and-copilot",
+          "label": "civicmarketplace.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 37,
+      "buyerNote": "",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          74,
+          36
+        ],
+        "impact": [
+          16,
+          48
+        ],
+        "independence": [
+          72,
+          40
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    },
+    {
+      "name": "Darwin AI",
+      "shortName": "Darwin AI",
+      "vendor": "Darwin AI",
+      "category": "Specialty and AI governance",
+      "compliance": "No registry listing",
+      "complianceShort": "No registry listing",
+      "price": "Carahsoft: NASPO ValuePoint AR2472, TIPS, OMNIA",
+      "releaseDate": null,
+      "sourceUrl": "https://www.carahsoft.com/news/darwin-ai-and-carahsoft-partner-to-deliver-ai-governance-and-visibility-platform-to-state-and-local-government-agencies-2026",
+      "sources": [
+        {
+          "url": "https://www.carahsoft.com/news/darwin-ai-and-carahsoft-partner-to-deliver-ai-governance-and-visibility-platform-to-state-and-local-government-agencies-2026",
+          "label": "carahsoft.com"
+        },
+        {
+          "url": "https://www.darwingov.com/post/darwin-ai-named-to-government-technologys-2026-govtech-100",
+          "label": "darwingov.com"
+        }
+      ],
+      "registryLinks": [],
+      "score": {
+        "buyability": 0,
+        "sledAccess": 2,
+        "verifiedScale": 0,
+        "aiInProduction": 2,
+        "total": 4
+      },
+      "top10Rank": null,
+      "rankOverall": 39,
+      "buyerNote": "Cooperative vehicles.",
+      "newThisEdition": false,
+      "plotted": true,
+      "pos": {
+        "readiness": [
+          74,
+          44
+        ],
+        "impact": [
+          32,
+          50
+        ],
+        "independence": [
+          70,
+          38
+        ]
+      },
+      "alsoIncludes": null,
+      "discontinuedNote": null,
+      "checkedLabel": "December 2, 2026"
+    }
+  ]
+}

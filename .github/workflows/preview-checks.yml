@@ -1,0 +1,27 @@
+name: preview checks
+
+on:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: node scripts/check-copy.mjs
+      - name: Install Chrome
+        run: |
+          wget -q -O /tmp/chrome.deb https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          sudo apt-get update
+          sudo apt-get install -y /tmp/chrome.deb
+      - name: Axe, layout, and copy checks
+        run: node scripts/check-page.mjs
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+          SHOT_DIR: /tmp/govai-shots
