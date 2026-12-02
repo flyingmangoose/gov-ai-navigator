@@ -154,7 +154,7 @@ export function App() {
                 <div><b>{freshCount}</b><span>new, not yet plotted</span></div>
               </div>
               <div className="byline">
-                <img src="/assets/book-cover.jpg" alt="Start at Zero book cover" width={44} height={68} />
+                <img src="/assets/start-at-zero-book.jpg" alt="Start at Zero book cover" width={44} height={68} />
                 <div>From the playbook in my book, <i>Start at Zero</i>.<br /><a href={BOOK_URL}>Get the book</a></div>
               </div>
             </div>
@@ -279,7 +279,7 @@ export function App() {
             <div id="book">
               <div className="eyebrow">The book</div>
               <div className="book">
-                <img src="/assets/book-cover.jpg" alt="Start at Zero book cover" width={104} height={160} />
+                <img src="/assets/start-at-zero-book.jpg" alt="Start at Zero book cover" width={104} height={160} />
                 <div>
                   <h3>Start at Zero</h3>
                   <p>My playbook for leading high-stakes modernization in the age of AI.</p>
